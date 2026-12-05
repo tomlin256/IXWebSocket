@@ -15,11 +15,10 @@ set (CMAKE_CXX_STANDARD 11)
 
 option(USE_TLS "Add TLS support" ON)
 
-include_directories(ws .)
-include_directories(ws ..)
-
 add_executable(ws
   ws.cpp)
+
+target_include_directories(ws PRIVATE ${CMAKE_CURRENT_SOURCE_DIR} ${CMAKE_CURRENT_SOURCE_DIR}/..)
 
 # CLI11 is vendored as a single header in third_party, and included as a system
 # header so that its warnings do not show up in our builds
