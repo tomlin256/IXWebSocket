@@ -29,6 +29,7 @@ set (TEST_TARGET_NAMES
   IXHttpClientUploadTest
   IXWebSocketHttpHeadersTest
   IXDNSLookupTest
+  IXGetFreePortTest
   IXWebSocketSubProtocolTest
   # IXWebSocketBroadcastTest ## FIXME was depending on cobra / take a broadcast server from ws
   IXStrCaseCompareTest

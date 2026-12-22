@@ -73,15 +73,7 @@ namespace ix
     {
         while (true)
         {
-#if defined(__has_feature)
-#if __has_feature(address_sanitizer)
-            int port = getAnyFreePortRandom();
-#else
             int port = getAnyFreePort();
-#endif
-#else
-            int port = getAnyFreePort();
-#endif
             //
             // Only port above 1024 can be used by non root users, but for some
             // reason I got port 7 returned with macOS when binding on port 0...
